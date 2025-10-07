@@ -1,0 +1,24 @@
+@font-face {
+    font-family: horizon ;
+    src: url('../fonts/horizon.otf') format('truetype');
+  }
+
+  @font-face {
+    font-family: BadgerValley ;
+    src: url('../fonts/BadgerValley.ttf') format('truetype');
+  }
+
+  @font-face {
+    font-family: Crasey ;
+    src: url('../fonts/Crasey.otf') format('truetype');
+  }
+
+  @font-face {
+    font-family: Ventella ;
+    src: url('../fonts/Ventella.otf') format('truetype');
+  }
+
+  @font-face {
+    font-family: YapariTrial-Regular ;
+    src: url('../fonts/YapariTrial-Regular.ttf') format('truetype');
+  }
